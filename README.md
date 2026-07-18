@@ -61,9 +61,9 @@ Extracting meaningful information from clinical narratives, biomedical literatur
 </td>
 <td width="50%" valign="top">
 
-### Medical Coding and Informatics
+### Medical Informatics
 
-Creating intelligent systems for automated medical coding, clinical documentation, interoperability, and healthcare data management.
+Creating intelligent systems for automated  clinical documentation, interoperability, and healthcare data management.
 
 </td>
 </tr>
