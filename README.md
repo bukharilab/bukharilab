@@ -1,183 +1,100 @@
 <div align="center">
 
-# Bukhari Lab
+# BUKHARI LAB
+### Biomedical data science · Trustworthy healthcare AI · Knowledge engineering
 
-### Biomedical Data Science · Healthcare AI · Knowledge Engineering
+**Building transparent computational methods for biomedical discovery, clinical evidence and human-centered decision support.**
 
-**Advancing biomedical discovery and healthcare through transparent, explainable, and trustworthy artificial intelligence.**
+St. John's University · New York, USA
 
-<br>
-
-[![Website](https://img.shields.io/badge/Website-bukharilab.org-173B57?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bukharilab.org/)
-[![Research](https://img.shields.io/badge/Explore-Research-176D68?style=for-the-badge&logo=academia&logoColor=white)](https://bukharilab.org/research/)
-[![Projects](https://img.shields.io/badge/View-Projects-8B1E2D?style=for-the-badge&logo=github&logoColor=white)](https://bukharilab.org/projects/)
-[![Publications](https://img.shields.io/badge/Google-Scholar-C79A36?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=JhWJ5PEAAAAJ)
-
-<br>
-
-**St. John’s University · New York**
+[![Lab website](https://img.shields.io/badge/Lab_Website-bukharilab.org-163D50?style=for-the-badge)](https://bukharilab.org/) [![Research](https://img.shields.io/badge/Research-Explore-287D80?style=for-the-badge)](https://bukharilab.org/research/) [![Publications](https://img.shields.io/badge/Google_Scholar-Publications-C49B42?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=JhWJ5PEAAAAJ) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-BukhariLab-F3BB43?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/BukhariLab)
 
 </div>
 
 ---
 
-## About the Lab
+## Featured research projects
 
-The **Bukhari Lab** is a biomedical data science and healthcare artificial intelligence research group at **St. John’s University**.
-
-Our work focuses on developing computational methods and research software that make biomedical and healthcare data more understandable, connected, and actionable. We combine artificial intelligence, machine learning, natural language processing, knowledge graphs, semantic technologies, and health data science to address complex clinical and biomedical challenges.
-
-We are especially interested in building systems that are not only accurate, but also **transparent, explainable, reproducible, and trustworthy**.
-
----
-
-## Research Focus
+Explore the science, papers, research artifacts and educational project pages.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### Trustworthy Healthcare AI
-
-Developing transparent and explainable artificial intelligence methods that support responsible healthcare decision-making.
-
+<a href="https://github.com/bukharilab/MediLoom"><img src="https://github.com/bukharilab/MediLoom/raw/refs/heads/main/logo.svg" alt="MediLoom" width="320"></a>
+<h3>MediLoom</h3>
+Automated medical knowledge graph generation and enrichment from biomedical ontologies and embeddings.
+<p><a href="https://github.com/bukharilab/MediLoom">Code</a> · <a href="https://arxiv.org/abs/2405.02321">Paper</a> · <a href="https://huggingface.co/spaces/BukhariLab/MediLoom">Interactive project</a></p>
 </td>
 <td width="50%" valign="top">
-
-### Biomedical Knowledge Graphs
-
-Connecting biomedical concepts, clinical information, and scientific knowledge through semantic technologies and structured representations.
-
+<a href="https://github.com/bukharilab/pulmobench"><img src="https://github.com/bukharilab/pulmobench/raw/refs/heads/main/logo.svg" alt="PulmoBench" width="320"></a>
+<h3>PulmoBench</h3>
+Evaluating biomedical knowledge graph readiness for explainable drug repurposing in pulmonary diseases.
+<p><a href="https://github.com/bukharilab/pulmobench">Code and artifacts</a> · <a href="https://huggingface.co/datasets/BukhariLab/PulmoBench">Benchmark card</a></p>
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
-
-### Clinical Natural Language Processing
-
-Extracting meaningful information from clinical narratives, biomedical literature, and unstructured healthcare data.
-
+<a href="https://github.com/bukharilab/SynTrustBench"><img src="https://github.com/bukharilab/SynTrustBench/raw/refs/heads/main/logo.svg" alt="SynTrustBench" width="320"></a>
+<h3>SynTrustBench</h3>
+Calibrated false-positive rates and certified limits of detection for synthetic clinical data evaluation.
+<p><a href="https://github.com/bukharilab/SynTrustBench">Code</a> · <a href="https://doi.org/10.64898/2026.08.05.26359803">Preprint</a> · <a href="https://huggingface.co/datasets/BukhariLab/SynTrustBench">Benchmark card</a></p>
 </td>
 <td width="50%" valign="top">
-
-### Medical Informatics
-
-Creating intelligent systems for automated  clinical documentation, interoperability, and healthcare data management.
-
+<a href="https://github.com/bukharilab/FHIRTrustBench"><img src="https://github.com/bukharilab/FHIRTrustBench/raw/refs/heads/main/logo.svg" alt="FHIRTrustBench" width="320"></a>
+<h3>FHIRTrustBench</h3>
+Structured evidence-grounded evaluation of FHIR-integrated clinical AI systems.
+<p><a href="https://github.com/bukharilab/FHIRTrustBench">Project</a> · <a href="https://doi.org/10.64898/2026.07.08.26357574">Preprint</a> · <a href="https://huggingface.co/datasets/BukhariLab/FHIRTrustBench">Benchmark card</a></p>
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
-
-### Predictive Health Analytics
-
-Applying machine learning and statistical methods to clinical outcomes, risk prediction, population health, and decision support.
-
+<a href="https://github.com/bukharilab/BurnoutSurveillanceAI"><img src="https://github.com/bukharilab/BurnoutSurveillanceAI/raw/refs/heads/main/logo.svg" alt="BurnoutSignal" width="320"></a>
+<h3>BurnoutSignal</h3>
+Computable clinician burnout surveillance from clinical narratives and workload-related proxies.
+<p><a href="https://github.com/bukharilab/BurnoutSurveillanceAI">Code</a> · <a href="https://arxiv.org/abs/2509.04497">Preprint</a> · <a href="https://huggingface.co/spaces/BukhariLab/BurnoutSignal">Project page</a></p>
 </td>
 <td width="50%" valign="top">
-
-### Biomedical Data Integration
-
-Combining heterogeneous biomedical and clinical datasets to support research, discovery, and translational applications.
-
+<h3>TRACE</h3>
+<strong>Evidence selection in biomedical question answering</strong>
+<p>Investigating counterbalancing, citation and abstention to support transparent evidence-grounded biomedical AI.</p>
+<p><a href="https://github.com/bukharilab/TRACE">Repository</a> · <a href="https://bukharilab.github.io/TRACE/">Project website</a> · <a href="https://huggingface.co/datasets/BukhariLab/TRACE">Benchmark card</a></p>
 </td>
 </tr>
 </table>
 
----
+## Research programs
 
-## What We Build
-
-Our GitHub organization hosts research software, technical prototypes, datasets, knowledge representation tools, and reproducible computational workflows related to:
-
-- Biomedical and clinical knowledge graphs
-- Explainable and trustworthy artificial intelligence
-- Medical coding and clinical informatics
-- Healthcare interoperability and FHIR
-- Natural language processing for healthcare
-- Clinical decision support systems
-- Biomedical ontology and metadata generation
-- Predictive modeling and health outcomes research
-- Research-focused web applications and APIs
-
----
-
-## Explore Our Work
-
-| Resource | Description |
+| Area | Research direction |
 |---|---|
-| [Research](https://bukharilab.org/research/) | Learn about our research areas, methods, and scientific goals. |
-| [Projects](https://bukharilab.org/projects/) | Explore completed and ongoing research projects. |
-| [Publications](https://scholar.google.com/citations?hl=en&user=JhWJ5PEAAAAJ) | View peer-reviewed publications and scholarly work. |
-| [Team](https://bukharilab.org/team/) | Meet the researchers and collaborators behind the lab. |
-| [News](https://bukharilab.org/blog/) | Read updates about publications, presentations, grants, and lab activities. |
-| [Contact](https://bukharilab.org/contact/) | Connect with the lab regarding research and collaboration. |
+| **Trustworthy clinical AI** | Reliability, uncertainty, abstention, synthetic-data fitness and interoperability |
+| **Biomedical knowledge engineering** | Ontologies, knowledge graph construction, provenance and explainable drug repurposing |
+| **Medical coding and clinical informatics** | Automated clinical code prediction, graph constraints and auditable computational workflows; [NSF medical coding research](https://github.com/bukharilab/NSF-PFI-TT-2431840-Medical-Coding-Research) |
+| **Clinical natural language processing** | Evidence extraction, clinical notes, biomedical literature and semantic representations |
+| **Predictive health analytics** | Clinical outcomes, risk modeling and longitudinal research |
+
+## Open science and resources
+
+- [All repositories](https://github.com/bukharilab?tab=repositories) — research software, notebooks, datasets and reproducibility materials.
+- [Hugging Face research hub](https://huggingface.co/BukhariLab) — project demonstrations, benchmark cards and release documentation.
+- [Lab project directory](https://bukharilab.org/projects/) · [Research](https://bukharilab.org/research/) · [Publications](https://bukharilab.org/papers/).
+- [CEDAROnDemand](https://github.com/bukharilab/CEDAROnDemand) — ontology-based scientific metadata generation.
+- [AIRR standards](https://github.com/bukharilab/airr-standards) · [Semantically](https://github.com/bukharilab/gosemantically) — community standards and semantic data technologies.
+
+**Reproducibility and responsible release.** Each project documents its own access requirements, citation and license. Restricted clinical datasets are obtained through their original providers rather than redistributed. Benchmark cards may describe planned releases without containing the underlying dataset.
+
+## Collaborate with us
+
+**Principal Investigator:** Dr. Syed Ahmad Chan Bukhari · St. John's University
+
+We welcome collaborations with scientists, clinicians, students and engineers in biomedical informatics, healthcare AI, knowledge engineering and clinical data science.
+
+[Meet the team](https://bukharilab.org/team/) · [Contact Bukhari Lab](https://bukharilab.org/contact/) · [News](https://bukharilab.org/blog/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=JhWJ5PEAAAAJ)
 
 ---
-
-## Open and Reproducible Research
-
-We believe that scientific progress is strengthened by collaboration, transparency, and reproducibility.
-
-Whenever possible, our repositories include:
-
-- Clear technical documentation
-- Reproducible research workflows
-- Structured project organization
-- Installation and usage instructions
-- Research context and related publications
-- Open-source tools that can support future biomedical research
-
-Repository-specific setup instructions, dependencies, licensing information, and citation guidance can be found within each project.
-
----
-
-## Collaboration
-
-We welcome opportunities to collaborate with researchers, clinicians, students, engineers, and organizations working in:
-
-- Biomedical informatics
-- Healthcare artificial intelligence
-- Knowledge graphs and semantic technologies
-- Clinical natural language processing
-- Medical coding and billing automation
-- Explainable machine learning
-- Health data interoperability
-- Translational biomedical research
-
-Visit our [contact page](https://bukharilab.org/contact/) to learn more.
-
----
-
-## Principal Investigator
-
-**Dr. Syed Ahmad Chan Bukhari**  
-Bukhari Lab  
-St. John’s University  
-New York, United States
-
-[View publications on Google Scholar](https://scholar.google.com/citations?hl=en&user=JhWJ5PEAAAAJ)
-
----
-
 <div align="center">
 
-## HUMAN + AI > HUMAN
+**HUMAN + AI > HUMAN**
 
-**Developing intelligent systems that strengthen human understanding, decision-making, and discovery.**
-
-<br>
-
-[Website](https://bukharilab.org/) ·
-[Research](https://bukharilab.org/research/) ·
-[Projects](https://bukharilab.org/projects/) ·
-[Publications](https://scholar.google.com/citations?hl=en&user=JhWJ5PEAAAAJ) ·
-[Contact](https://bukharilab.org/contact/)
-
-<br>
-
-© Bukhari Lab · St. John’s University
+Intelligent systems that strengthen human understanding, discovery and decision-making.
 
 </div>
