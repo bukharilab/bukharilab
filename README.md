@@ -4,7 +4,6 @@
 
 **Building transparent computational methods for biomedical discovery, clinical evidence and human-centered decision support.**
 
-St. John's University · New York
 
 [![Website](https://img.shields.io/badge/Lab-Website-154154?style=for-the-badge)](https://bukharilab.org/) [![Scholar](https://img.shields.io/badge/Research-Publications-287D80?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=JhWJ5PEAAAAJ) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Research_Hub-e5aa42?style=for-the-badge&logo=huggingface)](https://huggingface.co/BukhariLab)
 
