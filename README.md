@@ -62,13 +62,19 @@ Computable clinician burnout surveillance from clinical narratives and workload-
 </tr>
 </table>
 
+## Foundational machine learning
+
+<a href="https://github.com/bukharilab/PIcsC"><img src="https://github.com/bukharilab/PIcsC/raw/refs/heads/main/logo.svg" alt="PIcsC" width="320"></a>
+
+**PIcsC: Partitioning-Induced Covariate Shift Correction** — Fisher-information-based regularization for centralized and federated learning. [Repository](https://github.com/bukharilab/PIcsC) · [Preprint](https://arxiv.org/abs/2607.25441) · [Interactive project](https://huggingface.co/spaces/BukhariLab/PIcsC)
+
 ## Research programs
 
 | Area | Research direction |
 |---|---|
 | **Trustworthy clinical AI** | Reliability, uncertainty, abstention, synthetic-data fitness and interoperability |
 | **Biomedical knowledge engineering** | Ontologies, knowledge graph construction, provenance and explainable drug repurposing |
-| **Medical coding and clinical informatics** | Automated clinical code prediction, graph constraints and auditable computational workflows; [NSF medical coding research](https://github.com/bukharilab/NSF-PFI-TT-2431840-Medical-Coding-Research) |
+| **Medical coding and clinical informatics** | Automated clinical code prediction, graph constraints and auditable computational workflows; [NSF PFI-TT Award 2431840](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2431840) |
 | **Clinical natural language processing** | Evidence extraction, clinical notes, biomedical literature and semantic representations |
 | **Predictive health analytics** | Clinical outcomes, risk modeling and longitudinal research |
 
