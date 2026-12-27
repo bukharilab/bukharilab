@@ -1,7 +1,5 @@
 <div align="center">
 
-# BUKHARI LAB
-
 ### Biomedical Data Science · Trustworthy Healthcare AI · Knowledge Engineering
 
 **Building transparent computational methods for biomedical discovery, clinical evidence and human-centered decision support.**
